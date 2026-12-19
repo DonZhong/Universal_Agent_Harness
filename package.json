@@ -1,0 +1,32 @@
+{
+  "name": "universal-agent-harness",
+  "version": "0.1.0",
+  "description": "Universal Agent Harness (UAH) 一个模型无关、供应商无关、可扩展、可自托管的开源 AI Agent Harness。",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DonZhong/Universal_Agent_Harness.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/DonZhong/Universal_Agent_Harness/issues"
+  },
+  "homepage": "https://github.com/DonZhong/Universal_Agent_Harness#readme",
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
